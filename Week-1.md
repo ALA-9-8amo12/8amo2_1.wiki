@@ -46,12 +46,15 @@ Ik ga vandaag alles op github invullen
 
 Nee ik verwacht geen obstakels.
 
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb alle opdrachten af die af moesten zijn voor deze les.
 
 **Wat ga je vandaag doen?**
+Vandaag ga ik de groeps sjabloon en prive opdracht inleveren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Het is nog niet duidelijk waar ik dit moet inleveren, maar dit komt wel goed. Anders vraag ik dit aan mijn team.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
