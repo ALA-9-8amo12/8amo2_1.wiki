@@ -23,13 +23,13 @@ In word een sjabloon maken, en 10 tot 15 vragen voor de behoefte analyse bedenke
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee ik denk dat dit allemaal goed komt.
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+er was geen vorige keer
 **Wat ga je vandaag doen?**
-
+een word sjabloon maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+niks, moet wel lukken
 
 # Daily Standup
 
@@ -56,9 +56,10 @@ Vandaag ga ik de groeps sjabloon en prive opdracht inleveren
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Het is nog niet duidelijk waar ik dit moet inleveren, maar dit komt wel goed. Anders vraag ik dit aan mijn team.
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+ik heb een word sjabloon en vragen gemaakt
 **Wat ga je vandaag doen?**
-
+ik ga met m'n groepje een groepsversie maken van de documenten
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik weet niet waar ik het moet inleveren, ga ik vragen aan een docent
