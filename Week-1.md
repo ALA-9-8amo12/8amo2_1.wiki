@@ -26,8 +26,10 @@ Nee ik denk dat dit allemaal goed komt.
 ## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
 er was geen vorige keer
+
 **Wat ga je vandaag doen?**
 een word sjabloon maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niks, moet wel lukken
 
@@ -59,7 +61,9 @@ Het is nog niet duidelijk waar ik dit moet inleveren, maar dit komt wel goed. An
 ## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
 ik heb een word sjabloon en vragen gemaakt
+
 **Wat ga je vandaag doen?**
 ik ga met m'n groepje een groepsversie maken van de documenten
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 ik weet niet waar ik het moet inleveren, ga ik vragen aan een docent
