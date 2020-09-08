@@ -10,12 +10,15 @@ Verwacht obstakels/problemen zie je? Kan het team je helpen?
 ik verwacht geen problemen
 
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb vragen bedacht die gerelateerd zijn aan de onderwerpen van de behoefte analyse. Ook heb ik deze vragen besproken met mijn groep. Ook heb ik het groepssjabloon gemaakt.
 
 **Wat ga je vandaag doen? **
+Ik ga vandaag de individuele versie van de behoefte analyse maken. En hopelijk ook beginnen aan de groeps versie.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels en zodra deze toch voorkomen kan ik hulp vragen aan mijn groep.
 
 
 # Tolga Guler
