@@ -1,10 +1,13 @@
 # Dinsdag
-# Naam
+# Ivan
 **Wat heb je sinds de vorige stand-up gedaan? **
+ ik heb met mijn team groeps bestanden gemaakt en een interview gehouden
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** 
+ik ga de behoefteanalyse maken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht obstakels/problemen zie je? Kan het team je helpen? 
+ik verwacht geen problemen
 
 
 # Naam
