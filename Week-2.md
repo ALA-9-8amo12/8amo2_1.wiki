@@ -36,12 +36,17 @@ Ik verwacht geen obstakels of problemen.
 
 
 # Donderdag
-# Naam
+# Ivan
 **Wat heb je sinds de vorige stand-up gedaan? **
+behoefteanalyse gemaakt
+
 
 **Wat ga je vandaag doen? **
+plan van aanpak maken
+
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht geen problemen
 
 
 # Naam
