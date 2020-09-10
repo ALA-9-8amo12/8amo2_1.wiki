@@ -52,9 +52,12 @@ Ik verwacht geen obstakels of problemen.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Tolga Guler
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb de behoefte analyse gemaakt.
 
 **Wat ga je vandaag doen? **
+Beginnen met de plan van aanpak.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels of problemen.
