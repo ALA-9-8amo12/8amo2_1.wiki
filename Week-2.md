@@ -49,12 +49,15 @@ plan van aanpak maken
 ik verwacht geen problemen
 
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
+IK heb de individuele versie van de behoefte analyse gemaakt
 
 **Wat ga je vandaag doen? **
+Ik wou een plan van aanpak gaan maken maar ik was ziek deze dag
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Niet van toepassing
 
 
 # Tolga Guler
