@@ -17,12 +17,12 @@ Ik verwacht geen obstakels/problemen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tolga
+**Wat heb je sinds de vorige stand-up gedaan? ** Ik heb aan de groepsversie gewerkt van de plan van aanpak.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** Werken aan de individuele functioneel ontwerp
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 # Donderdag
 
