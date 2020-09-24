@@ -46,11 +46,11 @@ Het enigste probleem wat ik zie is dat mijn groepje het functioneel ontwerp nog 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tolga Guler
+**Wat heb je sinds de vorige stand-up gedaan? ** ik heb een begin gemaakt aand het functioneel ontwerp
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** verder met het functioneel ontwerp
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen obstakels.
 
 
