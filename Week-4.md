@@ -29,12 +29,15 @@ geen verwachte obstakels
 
 # Donderdag
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb het functioneel ontwerp gemaakt
 
 **Wat ga je vandaag doen? **
+Ik ga het technisch ontwerp maken en met mijn groepje de groeps versie van het functioneel ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Het enigste probleem wat ik zie is dat mijn groepje het functioneel ontwerp nog niet af heeft
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
