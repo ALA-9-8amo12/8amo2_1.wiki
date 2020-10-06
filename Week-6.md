@@ -20,12 +20,15 @@ technisch ontwerp maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachte obstakels
 
-# Naam
+# Tolga Guler
 **Wat heb je sinds de vorige stand-up gedaan? **
+Technisch ontwerp gemaakt en groepsversie functioneel ontwerp maken.
 
 **Wat ga je vandaag doen? **
+Ontwikkelomgeving maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels.
 
 # Donderdag
 
