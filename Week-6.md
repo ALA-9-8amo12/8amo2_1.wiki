@@ -1,11 +1,14 @@
 # Dinsdag
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
+We hebben het functioneel groepsontwerp gemaakt
 
 **Wat ga je vandaag doen? **
+Ik ga verder met de opdracht ontwikkel omgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+De groepsversie van het technisch ontwerp moet nog af, we wachten nog op 1 versie van een groepsgenoot
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
