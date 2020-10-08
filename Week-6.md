@@ -32,12 +32,13 @@ Ik verwacht geen obstakels.
 
 # Donderdag
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Ik ben begonnen aan het maken van de individuele versie van de ontwikkelomgeving opdracht
 **Wat ga je vandaag doen? **
-
+Ik ga vandaag de individuele versie van de ontwikkelomgeving opdracht afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee ik verwacht geen obstakels
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
