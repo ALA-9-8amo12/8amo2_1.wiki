@@ -10,12 +10,15 @@ Ik wacht nog op documentatie van een groepsgenoot zodat we de groepsversie kunne
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Er kan een tijd probleem ontstaan.
 
-# Naam
+# Ivan
 **Wat heb je sinds de vorige stand-up gedaan? **
+ technisch ontwerp afgerond en ontwikkelomgeving gemaakt en afgerond
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** 
+de groepsversies maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+geen
 
 # Tolga Guler
 **Wat heb je sinds de vorige stand-up gedaan? ** Ik heb de technisch ontwerp verbeterd.
