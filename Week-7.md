@@ -17,12 +17,12 @@ Er kan een tijd probleem ontstaan.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tolga Guler
+**Wat heb je sinds de vorige stand-up gedaan? ** Ik heb de technisch ontwerp verbeterd.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** Wachten op een groepslid zijn documentatie.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 # Donderdag
 
