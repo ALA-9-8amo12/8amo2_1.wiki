@@ -46,11 +46,11 @@ Ik verwacht dat alles goed verloopt vandaag
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tolga Guler
+**Wat heb je sinds de vorige stand-up gedaan? ** Ik heb de groepsversie gemaakt van het technisch ontwerp en van het ontwikkelomgeving.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? ** Mijn groepje is klaar met alles dus ik ga een controle doen.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 
