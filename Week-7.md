@@ -29,12 +29,15 @@ geen
 
 # Donderdag
 
-# Naam
+# Maurice
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik en mijn groepsgenoten hebben de groep versie van het technisch ontwerp en de groep versie van de ontwikkel omgeving gemaakt
 
 **Wat ga je vandaag doen? **
+Wij hebben alle opdrachten af dus ik ga nog even een laatste controle doen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht dat alles goed verloopt vandaag
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
