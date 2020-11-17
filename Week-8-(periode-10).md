@@ -9,12 +9,15 @@ Ik ga vandaag mijn groep helpen met de front-end van de applicatie zoals animati
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Mijn team kan hun werk niet volledig afmaken als ik niet alles op tijd aanlever.
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
+ik heb de vorige keer besproken met mijn groepje hoe we dit project gaan aanpakken (taken verdelen, github structuur, etc.)
 
 **Wat ga je vandaag doen?**
+ik ga vandaag werken aan het splashscreen met waarschijnlijk wat hulp van maurice
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+geen verwachte obstakels
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
