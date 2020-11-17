@@ -19,12 +19,15 @@ ik ga vandaag werken aan het splashscreen met waarschijnlijk wat hulp van mauric
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachte obstakels
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tolga
+**Wat heb je sinds de vorige stand-up gedaan?** 
+Ik heb de vorige keer met mijn groepje besproken hoe we het project gaan aanpakken.
 
 **Wat ga je vandaag doen?**
+Ik ga de menuscherm maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht geen obstakels.
 
 
 # Donderdag
