@@ -31,12 +31,15 @@ ik verwacht geen obstakels.
 
 
 # Donderdag
-## Naam
+Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb vorige keer het project opgezet en ik ben bezig geweest met het maken van de logo's
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag verder met het maken van de logo's
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
