@@ -51,9 +51,12 @@ ik verwacht vandaag de splashscreen af te maken en dan doorwerken aan het volgen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachtte obstakels
 
-## Naam
+## Tolga
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb een begin gemaakt met het menu.
 
 **Wat ga je vandaag doen?**
+Verder werken aan het menu.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels
