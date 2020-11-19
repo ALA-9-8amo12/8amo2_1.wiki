@@ -31,7 +31,7 @@ ik verwacht geen obstakels.
 
 
 # Donderdag
-Maurice
+## Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb vorige keer het project opgezet en ik ben bezig geweest met het maken van de logo's
 
