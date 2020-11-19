@@ -41,12 +41,15 @@ Ik ga vandaag verder met het maken van de logo's
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels.
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
+ik heb een begin aan het splashscreen gemaakt
 
 **Wat ga je vandaag doen?**
+ik verwacht vandaag de splashscreen af te maken en dan doorwerken aan het volgende onderdeel of eventueel mijn team genoten helpen als dit nodig is
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+geen verwachtte obstakels
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
