@@ -19,12 +19,15 @@ ik ga kijken of maurice kan helpen met firebase en anders ga ik aan de slag met 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachte obstakels
 
-## Naam
+## Tolga
 **Wat heb je sinds de vorige stand-up gedaan?**
+Het menu scherm gemaakt en de functionaliteiten daarbij toegepast.
 
 **Wat ga je vandaag doen?**
+De groep helpen met de firebase.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Verwacht geen obstakels
 
 
 # Dinsdag
