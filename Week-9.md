@@ -31,12 +31,12 @@ Verwacht geen obstakels
 
 
 # Dinsdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb een script geschreven dat er voor zorgt dat een google spreadsheet upload naar firebase
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga vandaag verder met het toevoegen van informatie in het google spreadsheet
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
