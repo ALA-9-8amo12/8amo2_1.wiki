@@ -1,10 +1,13 @@
 # Maandag
-## Naam
+## Maurice
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik ben begonnen aan het oefen scherm
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag proberen het oefen scherm werkende te krijgen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Er zou misschien een probleem kunnen ontstaan door bij het toevoegen van de swipebar
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
