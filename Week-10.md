@@ -54,12 +54,12 @@ geen verwachte problemen
 
 
 # Donderdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb gewerkt aan het oefenscherm.
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga het categorie scherm alle firebase entries pakt en hier de grote van de lijst mee bepaald.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht wel obstakels.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
