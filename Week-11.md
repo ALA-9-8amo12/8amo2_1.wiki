@@ -1,10 +1,10 @@
 # Maandag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb het categorie scherm gefixt
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga vandaag mijn team helpen en uitleggen wat ik heb gedaan
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht ergens een klein probleem maar ik heb dit probleem zelf ook al een keer gehad en opgelost.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
