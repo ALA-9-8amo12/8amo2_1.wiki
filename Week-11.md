@@ -45,12 +45,12 @@
 
 
 # Donderdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb met mijn team besproken wat we gaan doen en hier ook al aan begonnen
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga verder met het speel scherm
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht vandaag weining obstakels
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
