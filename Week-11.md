@@ -22,12 +22,12 @@
 
 
 # Dinsdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb mijn team geholpen met een paar errors
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga vandaag bespreken hoe we het maken van het speel scherm gaan aanpakken en hier ook aan beginnen
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Als er problemen zijn kan mijn team me een bericht sturen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
