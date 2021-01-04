@@ -1,10 +1,13 @@
 # Maandag
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+Verder gewerkt aan het over scherm.
 
 **Wat ga je vandaag doen?**
+Verder werken aan het over scherm.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
