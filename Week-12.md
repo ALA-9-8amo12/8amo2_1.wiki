@@ -1,10 +1,13 @@
 # Maandag
-## Naam
+## Maurice
 **Wat is af? En wat moet nog gedaan worden deze week?**
+Het oefen scherm is af. De andere schermen moeten nog gedaan worden.
 
 **Wat heb je sinds de vorige stand-up gedaan?**
+Overlegt wat er gedaan moet worden.
 
 **Wat ga je vandaag doen?**
+Beginnen aan het over scherm
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -28,8 +31,9 @@
 
 
 # Dinsdag
-## Naam
+## Maurice
 **Wat is af? En wat moet nog gedaan worden deze week?**
+Het oefen scherm is af. De andere schermen moeten nog gedaan worden
 
 **Wat heb je sinds de vorige stand-up gedaan?**
 
