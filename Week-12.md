@@ -10,6 +10,7 @@ Overlegt wat er gedaan moet worden.
 Beginnen aan het over scherm
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik zie geen problemen en mijn team kan mij altijd vragen stellen.
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
