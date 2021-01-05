@@ -19,12 +19,15 @@ oefen af maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 mijn code verwerken in dat van maurice, misschien heb ik hem nodig daarbij
 
-## Naam
+## Tolga
 **Wat heb je sinds de vorige stand-up gedaan?**
+Het speel scherm gemaakt
 
 **Wat ga je vandaag doen?**
+Het speel scherm nakijken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen problemen
 
 
 # Dinsdag
@@ -45,12 +48,15 @@ oefen af maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 mijn code verwerken in dat van maurice, misschien heb ik hem nodig daarbij
 
-## Naam
+## Tolga
 **Wat heb je sinds de vorige stand-up gedaan?**
+Het speel scherm nagekeken
 
 **Wat ga je vandaag doen?**
+Nog kleine toepassingen toevoegen aan het speel scherm.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht geen obstakels.
 
 
 # Donderdag
