@@ -25,12 +25,12 @@ Ik verwacht geen obstakels.
 
 
 # Dinsdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?** Gewerkt aan het over scherm
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Verder werken aan het over scherm
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen problemen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
