@@ -35,12 +35,15 @@ mijn code verwerken in dat van maurice, misschien heb ik hem nodig daarbij
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen problemen
 
-## Naam
+## Ivan
 **Wat heb je sinds de vorige stand-up gedaan?**
+ik was bezig met het laatste deel van het oefenscherm
 
 **Wat ga je vandaag doen?**
+oefen af maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+mijn code verwerken in dat van maurice, misschien heb ik hem nodig daarbij
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
