@@ -16,12 +16,12 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tolag
+**Wat heb je sinds de vorige stand-up gedaan?** Gewerkt aan de score toevoeging functie bij de speel scherm
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Verder werken aan de speel scherm
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Verwacht geen obstakels
 
 
 # Dinsdag
@@ -42,12 +42,12 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tolga
+**Wat heb je sinds de vorige stand-up gedaan?** Gewerkt aan de score toevoeging functie voor de speel scherm.
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Verder werken aan de speel scherm
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 
 # Donderdag
@@ -68,11 +68,11 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tolga
+**Wat heb je sinds de vorige stand-up gedaan?** De score toevoeging functie afgemaakt
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Een finish scherm maken voor de speel scherm.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Verwacht geen obstakels
 
 
