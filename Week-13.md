@@ -60,6 +60,16 @@ ik verwacht geen obstakels.
 
 
 # Donderdag
+## Maurice
+**Wat heb je sinds de vorige stand-up gedaan?**
+Verder gewerkt aan het over scherm
+
+**Wat ga je vandaag doen?**
+Ik ga beginnen aan het inlog systeem en verder werken aan het over scherm
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -74,11 +84,5 @@ ik verwacht geen obstakels.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
