@@ -77,12 +77,12 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tolga 
+**Wat heb je sinds de vorige stand-up gedaan?** Een paar problemen gevonden in de speel scherm
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** De problemen oplossen
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels
 
 
 
